@@ -16,11 +16,13 @@ import type { CatalogItem, WorkDetails } from './models/content'
 import negativePlaceholder from './assets/placeholders/content-placeholder.png'
 import homeBanner from './assets/backgrounds/home-banner.png'
 import { matchesSearch } from './utils/search'
+import { paginationControls } from './utils/pagination'
 import './App.css'
 
 const Dashboard = import.meta.env.DEV ? lazy(() => import('./pages/Dashboard')) : null
 const LocalEditor = import.meta.env.DEV ? lazy(() => import('./pages/LocalEditor')) : null
 const currentYear = new Date().getFullYear()
+const discoverPageSize = 20
 
 function ScrollRestoration() {
   const { pathname } = useLocation()
@@ -87,11 +89,13 @@ function Discover() {
   const typeParam = params.get('type')
   const type = typeParam === 'film' || typeParam === 'series' ? typeParam : 'all'
   const query = params.get('q') ?? ''
+  const requestedPage = Number(params.get('page'))
   if (categorySlug && !category) return <NotFound/>
   function update(key: string, value: string) {
     const next = new URLSearchParams(params)
     next.delete('kind')
     next.delete('platform')
+    next.delete('page')
     if (value) next.set(key, value); else next.delete(key)
     setParams(next, { replace: true })
   }
@@ -100,19 +104,36 @@ function Discover() {
     const fields = [post.title, post.description, ...post.body, production?.title, production?.originalTitle, production?.year, production?.synopsis, production?.franchise, ...(production?.cast ?? []), ...(production?.genres ?? []), ...(production?.countries ?? []), ...(production?.languages ?? []), categories.find(item => item.id === post.categoryId)?.name, text.catalog.platforms[post.platform], ...(production?.directors ?? []), ...(production?.writers ?? []), ...(production?.editors ?? []), ...(production?.providerIds ?? []), ...(production?.providerIds ?? []).map(id => providers.find(provider => provider.id === id)?.name)]
     return (!category || post.categoryId === category.id) && (type === 'all' || post.work?.type === type) && matchesSearch(query, fields)
   })
+  const pageCount = Math.ceil(visible.length / discoverPageSize)
+  const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? Math.min(requestedPage, Math.max(pageCount, 1)) : 1
+  const pageItems = visible.slice((page - 1) * discoverPageSize, page * discoverPageSize)
+  const pageControls = paginationControls(page, pageCount)
+  const categoryParams = new URLSearchParams(params)
+  categoryParams.delete('page')
+  function goToPage(nextPage: number) {
+    const next = new URLSearchParams(params)
+    if (nextPage === 1) next.delete('page'); else next.set('page', String(nextPage))
+    setParams(next)
+    document.querySelector('.discover-story-grid')?.scrollIntoView?.({ block: 'start' })
+  }
   return <section className="page-section discover-page">
     <div className="discover-header">
       <div className="discover-heading"><h1>{category?.name ?? text.discover.title}</h1><p className="page-description">{category?.description ?? text.catalog.description}</p></div>
       <div className="discover-search"><div className="search" role="search"><Search size={18} aria-hidden="true"/><input aria-label={text.discover.search} placeholder={text.discover.search} value={query} dir="rtl" inputMode="search" enterKeyHint="search" autoComplete="off" onChange={event => update('q', event.target.value)}/>{query && <button className="clear-search" type="button" aria-label={text.discover.clearSearch} onClick={() => update('q', '')}><X size={16}/></button>}</div></div>
     </div>
     <div className="discover-controls">
-    <nav className="category-nav" aria-label={text.catalog.categories}><NavLink to={{ pathname: '/discover', search: params.toString() }} end>{text.catalog.allCategories}</NavLink>{categories.map(item => <NavLink key={item.id} to={{ pathname: `/category/${item.slug}`, search: params.toString() }}>{item.name}</NavLink>)}</nav>
+    <nav className="category-nav" aria-label={text.catalog.categories}><NavLink to={{ pathname: '/discover', search: categoryParams.toString() }} end>{text.catalog.allCategories}</NavLink>{categories.map(item => <NavLink key={item.id} to={{ pathname: `/category/${item.slug}`, search: categoryParams.toString() }}>{item.name}</NavLink>)}</nav>
     <div className="filter-bar">
       <div className="tabs work-type-tabs" role="group" aria-label={text.discover.typeFilter}>{(['all', 'film', 'series'] as const).map(value => <button key={value} aria-pressed={type === value} className={type === value ? 'selected' : ''} onClick={() => update('type', value === 'all' ? '' : value)}>{text.discover[value]}</button>)}</div>
 
     </div>
     </div>
-    <section className="content-group" aria-live="polite" aria-label={text.home.latest}>{visible.length > 0 ? <div className="story-grid discover-story-grid">{visible.map(story => <StoryCard key={story.id} story={story}/>)}</div> : <p className="empty">{query.trim() ? text.discover.empty : text.discover.emptyType}</p>}</section>
+    <section className="content-group" aria-live="polite" aria-label={text.home.latest}>{visible.length > 0 ? <div className="story-grid discover-story-grid">{pageItems.map(story => <StoryCard key={story.id} story={story}/>)}</div> : <p className="empty">{query.trim() ? text.discover.empty : text.discover.emptyType}</p>}</section>
+    {pageCount > 1 && <nav className="discover-pagination" aria-label={text.discover.pagination} dir="rtl">
+      <button type="button" onClick={() => goToPage(page - 1)} disabled={page === 1}>{text.discover.previous}</button>
+      <div className="discover-page-numbers">{pageControls.map((control, index) => control === 'ellipsis' ? <span className="discover-page-ellipsis" aria-hidden="true" key={`ellipsis-${index}`}>…</span> : <button key={control} type="button" aria-label={`${text.discover.page} ${control}`} aria-current={control === page ? 'page' : undefined} onClick={() => goToPage(control)}>{control}</button>)}</div>
+      <button type="button" onClick={() => goToPage(page + 1)} disabled={page === pageCount}>{text.discover.next}</button>
+    </nav>}
   </section>
 }
 function About() {

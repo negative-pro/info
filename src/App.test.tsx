@@ -73,7 +73,7 @@ describe('Arabic website catalog', () => {
     expect(document.querySelector('.home-video-card .card-description')).toBeNull()
     expect(screen.getByRole('heading', { name: articles[0].title })).toBeInTheDocument()
     await userEvent.click(screen.getByRole('link', { name: text.home.seeMore }))
-    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length)
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(Math.min(items.length, 20))
     expect(document.querySelector('.home-video-card')).toBeNull()
   })
   it('shows published articles in the blog', () => {
@@ -97,8 +97,26 @@ describe('Arabic website catalog', () => {
   it('shows only YouTube posts and ignores old platform URLs', () => {
     page('/discover?platform=tiktok')
     expect(screen.queryByRole('group', { name: text.discover.typeFilter })).toBeInTheDocument()
-    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length)
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(Math.min(items.length, 20))
+    expect(screen.getByRole('navigation', { name: text.discover.pagination })).toBeInTheDocument()
+  })
+  it('paginates Discover in groups of twenty and resets the page after filtering', async () => {
+    page('/discover')
+    const pagination = screen.getByRole('navigation', { name: text.discover.pagination })
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(20)
+    expect(screen.getByRole('button', { name: `${text.discover.page} 1` })).toHaveAttribute('aria-current', 'page')
+    await userEvent.click(screen.getByRole('button', { name: text.discover.next }))
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length - 20)
+    expect(screen.getByRole('button', { name: `${text.discover.page} 2` })).toHaveAttribute('aria-current', 'page')
+    expect(pagination.querySelector('button:disabled')).toHaveTextContent(text.discover.next)
+    await userEvent.type(screen.getByRole('textbox'), 'netflix')
+    expect(screen.queryByRole('navigation', { name: text.discover.pagination })).not.toBeInTheDocument()
     expect(screen.getByRole('heading', { name: rip.title })).toBeInTheDocument()
+  })
+  it('opens a requested Discover page directly', () => {
+    page('/discover?page=2')
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length - 20)
+    expect(screen.getByRole('button', { name: `${text.discover.page} 2` })).toHaveAttribute('aria-current', 'page')
   })
   it('filters movies and series and retains search across categories', async () => {
     page('/discover?type=film')
@@ -130,7 +148,7 @@ describe('Arabic website catalog', () => {
     expect(screen.getByRole('heading', { name: rip.title })).toBeInTheDocument()
   })
   it('opens review details with known metadata only', async () => {
-    page('/category/foreign')
+    page('/category/foreign?q=netflix')
     await userEvent.click(screen.getByRole('heading', { name: rip.title }))
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(rip.title)
     for (const link of screen.getAllByRole('link', { name: text.catalog.youtube })) expect(link).toHaveAttribute('href', rip.externalUrl)
@@ -141,7 +159,7 @@ describe('Arabic website catalog', () => {
     expect(screen.queryByText(text.catalog.rating)).not.toBeInTheDocument()
   })
   it('links YouTube thumbnails to the original video', () => {
-    page('/discover')
+    page('/discover?q=netflix')
     const link = screen.getAllByRole('link', { name: text.catalog.youtube }).find(action => action.getAttribute('href') === rip.externalUrl && action.querySelector('img'))!
     expect(link).toHaveAttribute('href', rip.externalUrl)
     expect(link).toHaveAttribute('target', '_blank')
