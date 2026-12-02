@@ -1,0 +1,13 @@
+{
+  "id": "syria",
+  "name": "سوريا",
+  "intro": "من أول فيلم صامت إلى دراما شاهدها العالم العربي.",
+  "events": [
+    { "year": 1928, "era": "silent", "type": "cinema", "title": "المتهم البريء", "description": "يُعد أول فيلم روائي سوري طويل؛ بداية محلية لصناعة السينما الصامتة بالأبيض والأسود.", "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf" },
+    { "year": 1960, "era": "blackWhite", "type": "television", "title": "انطلاق التلفزيون السوري", "description": "بدأ البث التلفزيوني في دمشق في 23 تموز، وكانت الصورة في بداياتها بالأبيض والأسود.", "source": "https://gulfnews.com/amp/story/world%2Fmena%2Fsyria-tv-archives-lose-treasure-chest-of-history-1.1913908" },
+    { "year": 1960, "era": "blackWhite", "type": "series", "title": "الغريب: بداية الدراما التلفزيونية", "description": "من أوائل الأعمال الدرامية السورية للتلفزيون، أخرجه سليم قطايا مع انطلاق البث.", "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/" },
+    { "year": 1963, "era": "blackWhite", "type": "cinema", "title": "تأسيس المؤسسة العامة للسينما", "description": "تشكّلت مؤسسة رسمية للإنتاج والتوزيع، وبدأت مرحلة جديدة في تنظيم صناعة الفيلم السوري.", "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf" },
+    { "year": 1978, "era": "color", "type": "television", "title": "تجارب البث الملوّن", "description": "بدأت تجارب بث تلفزيوني بالألوان، بعد سنوات من هيمنة الصورة بالأبيض والأسود.", "source": "https://newikis.com/en/Channel_1_%28Syria%29" },
+    { "year": 2000, "era": "modern", "type": "series", "title": "الدراما السورية تعبر الحدود", "description": "في العقد الأول من الألفية الجديدة، صارت المسلسلات السورية تُعرض على نطاق واسع في المنطقة العربية.", "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/" }
+  ]
+}
