@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { describe, expect, it } from 'vitest'
@@ -18,9 +18,11 @@ describe('HistoryTimeline', () => {
     expect(screen.getByText('المتهم البريء')).toBeInTheDocument()
     expect(screen.getByText('1994')).toBeInTheDocument()
     expect(screen.getByText('1972')).toBeInTheDocument()
-    await user.click(screen.getByText('1972'))
-    expect(screen.getByText('صح النوم')).toBeVisible()
-    expect(screen.getByText('المخدوعون')).toBeVisible()
+    const year = screen.getByText('1972')
+    await user.click(year)
+    const works = within(year.closest('details')!)
+    expect(works.getByText('صح النوم')).toBeVisible()
+    expect(works.getByText('المخدوعون')).toBeVisible()
     await user.click(screen.getByText('1994'))
     expect(screen.getByText('نهاية رجل شجاع')).toBeVisible()
     expect(screen.getByText('حمام القيشاني')).toBeVisible()
