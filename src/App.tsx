@@ -47,7 +47,7 @@ function Header() {
   }
   const { pathname } = useLocation()
   const inDiscover = pathname === '/discover' || pathname.startsWith('/category/') || pathname.startsWith('/story/')
-  return <header className="header"><div className="nav-wrap"><Link to="/" onClick={scrollToTop} className="brand" aria-label={text.brand}><BrandLogo/></Link><nav aria-label={text.nav.label}>{(['home', 'discover', 'history', 'blog', 'about'] as const).map((key) => key === 'discover' ? <Link key={key} onClick={scrollToTop} to="/discover" className={inDiscover ? 'active' : undefined} aria-current={inDiscover ? 'page' : undefined}>{text.nav[key]}</Link> : <NavLink key={key} onClick={scrollToTop} to={key === 'home' ? '/' : `/${key}`} end={key !== 'blog'}>{text.nav[key]}</NavLink>)}</nav></div></header>
+  return <header className="header"><div className="nav-wrap"><Link to="/" onClick={scrollToTop} className="brand" aria-label={text.brand}><BrandLogo/></Link><nav aria-label={text.nav.label}>{(['home', 'discover', 'blog', 'about'] as const).map((key) => key === 'discover' ? <Link key={key} onClick={scrollToTop} to="/discover" className={inDiscover ? 'active' : undefined} aria-current={inDiscover ? 'page' : undefined}>{text.nav[key]}</Link> : <NavLink key={key} onClick={scrollToTop} to={key === 'home' ? '/' : `/${key}`} end={key !== 'blog'}>{text.nav[key]}</NavLink>)}</nav></div></header>
 }
 function StoryCard({ story }: { story: CatalogItem }) {
   const category = categories.find(item => item.id === story.categoryId)

@@ -3,11 +3,987 @@
   "name": "سوريا",
   "intro": "من أول فيلم صامت إلى دراما شاهدها العالم العربي.",
   "events": [
-    { "year": 1928, "era": "silent", "type": "cinema", "title": "المتهم البريء", "description": "يُعد أول فيلم روائي سوري طويل؛ بداية محلية لصناعة السينما الصامتة بالأبيض والأسود.", "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf" },
-    { "year": 1960, "era": "blackWhite", "type": "television", "title": "انطلاق التلفزيون السوري", "description": "بدأ البث التلفزيوني في دمشق في 23 تموز، وكانت الصورة في بداياتها بالأبيض والأسود.", "source": "https://gulfnews.com/amp/story/world%2Fmena%2Fsyria-tv-archives-lose-treasure-chest-of-history-1.1913908" },
-    { "year": 1960, "era": "blackWhite", "type": "series", "title": "الغريب: بداية الدراما التلفزيونية", "description": "من أوائل الأعمال الدرامية السورية للتلفزيون، أخرجه سليم قطايا مع انطلاق البث.", "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/" },
-    { "year": 1963, "era": "blackWhite", "type": "cinema", "title": "تأسيس المؤسسة العامة للسينما", "description": "تشكّلت مؤسسة رسمية للإنتاج والتوزيع، وبدأت مرحلة جديدة في تنظيم صناعة الفيلم السوري.", "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf" },
-    { "year": 1978, "era": "color", "type": "television", "title": "تجارب البث الملوّن", "description": "بدأت تجارب بث تلفزيوني بالألوان، بعد سنوات من هيمنة الصورة بالأبيض والأسود.", "source": "https://newikis.com/en/Channel_1_%28Syria%29" },
-    { "year": 2000, "era": "modern", "type": "series", "title": "الدراما السورية تعبر الحدود", "description": "في العقد الأول من الألفية الجديدة، صارت المسلسلات السورية تُعرض على نطاق واسع في المنطقة العربية.", "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/" }
+    {
+      "year": 1928,
+      "era": "silent",
+      "type": "cinema",
+      "title": "المتهم البريء",
+      "description": "يُعد أول فيلم روائي سوري طويل؛ بداية محلية لصناعة السينما الصامتة بالأبيض والأسود.",
+      "cast": [
+        "رشيد جلال",
+        "أيوب بدري",
+        "أحمد تللو"
+      ],
+      "castSource": "https://elcinema.com/work/1007585/cast",
+      "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf"
+    },
+    {
+      "year": 1960,
+      "era": "blackWhite",
+      "type": "television",
+      "title": "انطلاق التلفزيون السوري",
+      "description": "بدأ البث التلفزيوني في دمشق في 23 تموز، وكانت الصورة في بداياتها بالأبيض والأسود.",
+      "source": "https://gulfnews.com/amp/story/world%2Fmena%2Fsyria-tv-archives-lose-treasure-chest-of-history-1.1913908"
+    },
+    {
+      "year": 1960,
+      "era": "blackWhite",
+      "type": "series",
+      "title": "الغريب: بداية الدراما التلفزيونية",
+      "description": "من أوائل الأعمال الدرامية السورية للتلفزيون، أخرجه سليم قطايا مع انطلاق البث.",
+      "cast": [
+        "ياسر أبو الجبين",
+        "ثراء دبسي",
+        "بسام لطفي"
+      ],
+      "castSource": "https://elcinema.com/work/1774061/cast",
+      "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/"
+    },
+    {
+      "year": 1963,
+      "era": "blackWhite",
+      "type": "cinema",
+      "title": "تأسيس المؤسسة العامة للسينما",
+      "description": "تشكّلت مؤسسة رسمية للإنتاج والتوزيع، وبدأت مرحلة جديدة في تنظيم صناعة الفيلم السوري.",
+      "source": "https://static1.squarespace.com/static/613e6b4795ed212144c8ac79/t/655cfb1c24a981605c2decb4/1700592415339/Vol%2B13%2Bno%2B1%2B2007.pdf"
+    },
+    {
+      "year": 1978,
+      "era": "color",
+      "type": "television",
+      "title": "تجارب البث الملوّن",
+      "description": "بدأت تجارب بث تلفزيوني بالألوان، بعد سنوات من هيمنة الصورة بالأبيض والأسود.",
+      "source": "https://newikis.com/en/Channel_1_%28Syria%29"
+    },
+    {
+      "year": 2000,
+      "era": "modern",
+      "type": "series",
+      "title": "الدراما السورية تعبر الحدود",
+      "description": "في العقد الأول من الألفية الجديدة، صارت المسلسلات السورية تُعرض على نطاق واسع في المنطقة العربية.",
+      "source": "https://fanack.com/syria/culture-of-syria/the-rise-and-fall-of-the-syrian-drama/"
+    }
+  ],
+  "yearHighlights": [
+    {
+      "year": 1948,
+      "works": [
+        {
+          "title": "نور وظلام",
+          "type": "cinema",
+          "cast": [
+            "رفيق شكري",
+            "إيفيت فغالي",
+            "أنور البابا",
+            "حكمت محسن",
+            "سعد الدين بقدونس"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1005735/cast",
+          "director": "نزيه شهبندر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1960,
+      "works": [
+        {
+          "title": "الغريب",
+          "type": "series",
+          "cast": [
+            "ياسر أبو الجبين",
+            "ثراء دبسي",
+            "بسام لطفي"
+          ],
+          "source": "https://elcinema.com/work/1774061/cast",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1964,
+      "works": [
+        {
+          "title": "عقد اللؤلؤ",
+          "type": "cinema",
+          "cast": [
+            "صباح",
+            "فهد بلان",
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1007887/cast",
+          "director": "يوسف معلوف",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1965,
+      "works": [
+        {
+          "title": "سلطانة",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "رضا ميسر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        },
+        {
+          "title": "المليونيرة",
+          "type": "cinema",
+          "cast": [
+            "صباح",
+            "دريد لحام",
+            "نهاد قلعي",
+            "هالة شوكت"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1751346/cast",
+          "director": "يوسف معلوف",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "فندق الأحلام",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "فريال كريم",
+            "عمر ذو الفقار"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1004952/cast",
+          "director": "ألبير نجيب",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1967,
+      "works": [
+        {
+          "title": "غرام في اسطنبول",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "سيف الدين شوكت",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        },
+        {
+          "title": "الصعاليك",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "يوسف معلوف",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        }
+      ]
+    },
+    {
+      "year": 1968,
+      "works": [
+        {
+          "title": "النصابين الثلاثة",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "نيازي مصطفى",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        },
+        {
+          "title": "اللص الظريف",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "يوسف عيسى",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        },
+        {
+          "title": "مقالب غوار",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "رفيق السبيعي"
+          ],
+          "source": "https://elcinema.com/work/1395735/cast",
+          "director": null
+        },
+        {
+          "title": "حمام الهنا",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "منى واصف"
+          ],
+          "source": "https://elcinema.com/work/2009016/cast",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1969,
+      "works": [
+        {
+          "title": "خياط للسيدات",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "عاطف سالم",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "works": [
+        {
+          "title": "الصديقان",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "حسن الصيفي",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        }
+      ]
+    },
+    {
+      "year": 1971,
+      "works": [
+        {
+          "title": "امرأة تسكن وحدها",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "نجدي حافظ",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        },
+        {
+          "title": "واحد + واحد",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "يوسف معلوف",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "works": [
+        {
+          "title": "الفهد",
+          "type": "cinema",
+          "cast": [
+            "إغراء",
+            "أديب قدورة",
+            "أسعد فضة",
+            "خالد تاجا"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1004883/cast",
+          "director": "نبيل المالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "صح النوم",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "نجاح حفيظ"
+          ],
+          "source": "https://elcinema.com/work/2005112/cast",
+          "director": null
+        },
+        {
+          "title": "المخدوعون",
+          "type": "cinema",
+          "cast": [
+            "محمد خير حلواني",
+            "بسام لطفي",
+            "عبدالرحمن آل رشي"
+          ],
+          "source": "https://elcinema.com/work/1007831/cast",
+          "director": "توفيق صالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1973,
+      "works": [
+        {
+          "title": "ملح وسكر",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "رفيق السبيعي",
+            "نجاح حفيظ",
+            "ياسين بقوش"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "works": [
+        {
+          "title": "اليازرلي",
+          "type": "cinema",
+          "cast": [
+            "نادية أرسلان",
+            "منى واصف",
+            "عصام عبه جي",
+            "عبدالرحمن آل رشي",
+            "مها المصري"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "قيس الزبيدي",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "سرب الأبطال",
+          "type": "cinema",
+          "cast": [
+            "إغراء"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "مروان عكاوي",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "السيد التقدمي",
+          "type": "cinema",
+          "cast": [
+            "إغراء",
+            "عبدالرحمن آل رشي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "نبيل المالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "فرسان التحرير",
+          "type": "cinema",
+          "cast": [
+            "أديب قدورة"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "سهيل كنعان",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "هاوي مشاكل",
+          "type": "cinema",
+          "cast": [
+            "نبيلة النابلسي",
+            "محمود جبر",
+            "ناجي جبر"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "فيصل الياسري",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "المغامرة",
+          "type": "cinema",
+          "cast": [
+            "إغراء"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "محمد شاهين",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "كفر قاسم",
+          "type": "cinema",
+          "cast": [
+            "عبدالرحمن آل رشي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "برهان علوية",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "المطلوب رجل واحد",
+          "type": "cinema",
+          "cast": [
+            "أديب قدورة",
+            "إغراء",
+            "عبدالرحمن آل رشي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "جورج نصر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "الغجرية العاشقة",
+          "type": "cinema",
+          "cast": [
+            "سميرة توفيق",
+            "سيد المغربي",
+            "محمود جبر",
+            "صباح الجزائري",
+            "أديب قدورة",
+            "نجوى فؤاد"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "رضا ميسر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "غوار جيمس بوند",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "نبيلة النابلسي",
+            "أديب قدورة",
+            "ياسين بقوش"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "نبيل المالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "النصابون الخمسة",
+          "type": "cinema",
+          "cast": [
+            "ياسين بقوش"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "نجدي حافظ",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "بنات للحب",
+          "type": "cinema",
+          "cast": [
+            "إغراء",
+            "أديب قدورة",
+            "نبيلة النابلسي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "رضا ميسر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "امرأة من نار",
+          "type": "cinema",
+          "cast": [
+            "أديب قدورة"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "رضا ميسر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "رحلة عذاب",
+          "type": "cinema",
+          "cast": [
+            "أديب قدورة"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "رضا ميسر",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "نساء للشتاء",
+          "type": "cinema",
+          "cast": [
+            "نبيلة النابلسي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "سمير الغصيني",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "ملابسات حادثة عادية جدا",
+          "type": "cinema",
+          "cast": [
+            "محمد الحريري"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "هيثم حقي",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "works": [
+        {
+          "title": "صح النوم",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "نجاح حفيظ",
+            "ياسين بقوش"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "خلدون المالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "أسعد الوراق",
+          "type": "series",
+          "cast": [
+            "هاني الروماني",
+            "منى واصف"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "علاء الدين كوكش"
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "works": [
+        {
+          "title": "سمك بلا حسك",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "سمير الغصيني",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://www.filmmuseumandacademy.com/cinemaandfilmmaker/syrian-cinema-in-fifty-years-the-first-films"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "works": [
+        {
+          "title": "وادي المسك",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "نهاد قلعي",
+            "صباح الجزائري"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "works": [
+        {
+          "title": "أحلام المدينة",
+          "type": "cinema",
+          "cast": [
+            "باسل الأبيض",
+            "ياسمين خلاط",
+            "رفيق السبيعي"
+          ],
+          "source": "https://elcinema.com/work/1002216/cast",
+          "director": "محمد ملص",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "الحدود",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "رغدة",
+            "هاني الروماني"
+          ],
+          "source": "https://elcinema.com/work/1010547/cast",
+          "director": "دريد لحام",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "works": [
+        {
+          "title": "التقرير",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "رغدة",
+            "منى واصف",
+            "عمر حجو",
+            "عباس النوري"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1010549/cast",
+          "director": "دريد لحام",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "works": [
+        {
+          "title": "نجوم النهار",
+          "type": "cinema",
+          "cast": [
+            "عبداللطيف عبدالحميد",
+            "زهير رمضان",
+            "زهير عبدالكريم",
+            "سعد الدين بقدونس",
+            "مها الصالح"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1005283/cast",
+          "director": "أسامة محمد",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "works": [
+        {
+          "title": "ليالي ابن آوى",
+          "type": "cinema",
+          "cast": [
+            "أسعد فضة",
+            "نجاح العبدالله",
+            "بسام كوسا",
+            "غسان سليمان"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1003329/cast",
+          "director": "عبد اللطيف عبد الحميد",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "الكفرون",
+          "type": "cinema",
+          "cast": [
+            "دريد لحام",
+            "مادلين طبر",
+            "عمر حجو"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "director": "دريد لحام",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "هجرة القلوب إلى القلوب",
+          "type": "series",
+          "cast": [
+            "أسعد فضة",
+            "منى واصف",
+            "أيمن زيدان"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "هيثم حقي"
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "works": [
+        {
+          "title": "رسائل شفهية",
+          "type": "cinema",
+          "cast": [
+            "فايز قزق",
+            "أسعد فضة",
+            "رنا جمول",
+            "نهال الخطيب"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1009456/cast",
+          "director": "عبد اللطيف عبد الحميد",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        },
+        {
+          "title": "أبو كامل ج1",
+          "type": "series",
+          "cast": [
+            "أسعد فضة",
+            "منى واصف",
+            "سلمى المصري",
+            "عباس النوري"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "علاء الدين كوكش"
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "works": [
+        {
+          "title": "الدغري",
+          "type": "series",
+          "cast": [
+            "دريد لحام",
+            "منى واصف",
+            "حسن دكاك"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "هيثم حقي"
+        },
+        {
+          "title": "أيام شامية",
+          "type": "series",
+          "cast": [
+            "ناجي جبر",
+            "رفيق السبيعي",
+            "عباس النوري"
+          ],
+          "source": "https://elcinema.com/work/1357956/cast",
+          "director": null
+        },
+        {
+          "title": "الليل",
+          "type": "cinema",
+          "cast": [
+            "صباح الجزائري",
+            "فارس الحلو",
+            "عمر ملص"
+          ],
+          "source": "https://elcinema.com/work/1008758/cast",
+          "director": "محمد ملص",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "works": [
+        {
+          "title": "الكومبارس",
+          "type": "cinema",
+          "cast": [
+            "سمر سامي",
+            "بسام كوسا",
+            "وفاء موصللي",
+            "محمد الشيخ نجيب"
+          ],
+          "source": "https://www.safahat.org/books/75091952/0.2/",
+          "castSource": "https://elcinema.com/work/1001875/cast",
+          "director": "نبيل المالح",
+          "directorSource": "https://www.safahat.org/books/75091952/0.2/"
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "works": [
+        {
+          "title": "عيلة خمس نجوم",
+          "type": "series",
+          "cast": [
+            "سامية الجزائري",
+            "أندريه سكاف",
+            "أمل عرفة",
+            "فارس الحلو"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "هشام شربتجي"
+        },
+        {
+          "title": "نهاية رجل شجاع",
+          "type": "series",
+          "cast": [
+            "أيمن زيدان",
+            "سوزان نجم الدين",
+            "فارس الحلو"
+          ],
+          "source": "https://elcinema.com/work/1011413/cast",
+          "director": null
+        },
+        {
+          "title": "حمام القيشاني",
+          "type": "series",
+          "cast": [
+            "سلوم حداد",
+            "سلمى المصري",
+            "نبيلة النابلسي"
+          ],
+          "source": "https://elcinema.com/work/1577101/cast",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "works": [
+        {
+          "title": "يوميات مدير عام",
+          "type": "series",
+          "cast": [
+            "أيمن زيدان",
+            "نادين خوري",
+            "بسام كوسا"
+          ],
+          "source": "https://elcinema.com/person/1100997/filmography",
+          "director": null
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "works": [
+        {
+          "title": "إخوة التراب",
+          "type": "series",
+          "cast": [
+            "أيمن زيدان",
+            "سوزان نجم الدين",
+            "بسام لطفي",
+            "زهير عبدالكريم",
+            "جهاد عبدو"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "نجدة إسماعيل أنزور",
+          "castSource": "https://elcinema.com/work/1011414/cast",
+          "directorSource": "https://elcinema.com/work/1011414/"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "works": [
+        {
+          "title": "العبابيد",
+          "type": "series",
+          "cast": [
+            "رغدة",
+            "رشيد عساف",
+            "أسعد فضة",
+            "صباح الجزائري",
+            "هاني الروماني"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "بسام الملا",
+          "castSource": "https://elcinema.com/work/1010795/cast",
+          "directorSource": "https://elcinema.com/work/1010795/"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "works": [
+        {
+          "title": "عيلة 8 نجوم",
+          "type": "series",
+          "cast": [
+            "سامية الجزائري",
+            "جيانا عيد",
+            "أيمن رضا",
+            "حسام تحسين بيك",
+            "شكران مرتجى"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "هشام شربتجي",
+          "castSource": "https://elcinema.com/work/1786633/cast",
+          "directorSource": "https://elcinema.com/work/1786633/",
+          "cataloguedYear": 2000
+        },
+        {
+          "title": "سفر",
+          "type": "series",
+          "cast": [
+            "مازن الناطور",
+            "سمر سامي",
+            "طلحت حمدي",
+            "نورا رحال",
+            "عصام عبه جي"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "حاتم علي",
+          "castSource": "https://elcinema.com/work/1144479/cast",
+          "directorSource": "https://elcinema.com/work/1144479/"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "works": [
+        {
+          "title": "الكواسر",
+          "type": "series",
+          "cast": [
+            "رشيد عساف",
+            "سلوم حداد",
+            "سوزان نجم الدين",
+            "أسعد فضة",
+            "صباح عبيد"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "نجدة إسماعيل أنزور",
+          "castSource": "https://elcinema.com/work/1653534/cast",
+          "directorSource": "https://elcinema.com/work/1653534/",
+          "cataloguedYear": 1998
+        },
+        {
+          "title": "الفصول الأربعة ج1",
+          "type": "series",
+          "cast": [
+            "جمال سليمان",
+            "خالد تاجا",
+            "نبيلة النابلسي",
+            "هالة شوكت",
+            "يارا صبري",
+            "سليم صبري",
+            "سلمى المصري",
+            "بسام كوسا",
+            "مها المصري"
+          ],
+          "source": "https://syrmh.com/2020/07/24/%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/",
+          "director": "حاتم علي",
+          "castSource": "https://elcinema.com/work/1011042/cast",
+          "directorSource": "https://elcinema.com/work/1011042/cast"
+        }
+      ]
+    }
   ]
 }

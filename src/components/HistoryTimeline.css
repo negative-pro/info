@@ -4,3 +4,43 @@
 .history-world-origin{margin-bottom:60px}.history-world-origin:after{content:'';position:absolute;right:20px;top:50px;bottom:-94px;width:8px;background-color:var(--page);background-image:radial-gradient(circle,#80988a 1.6px,transparent 2px);background-position:center top;background-size:8px 11px;background-repeat:repeat-y;z-index:0}.history-world-origin .history-card{position:relative;z-index:1;justify-self:start;width:min(100%,520px);padding:17px 22px;border-style:dashed;border-color:#98a99b;background:var(--surface);box-shadow:none}.history-world-origin .history-card-top time{font-size:27px}.history-world-origin .history-type{margin-top:11px}.history-world-origin .history-card h2{font-size:20px;margin:6px 0}.history-world-origin .history-card p{font-size:14px;line-height:1.85}@media(max-width:600px){.history-world-origin{margin-bottom:48px}.history-world-origin:after{right:11px;bottom:-82px}.history-world-origin .history-card{padding:15px 17px}}
 .history-world-origin .history-card{justify-self:stretch;width:100%;max-width:none}.history-timeline:before{top:84px}@media(max-width:600px){.history-timeline:before{top:82px}}
 .history-country-beginning{display:block;width:max-content;max-width:100%;margin-top:16px;padding:3px 12px;border-radius:8px;background:#d9e8d8;color:#284936;font-size:13px;font-weight:700}[data-theme='dark'] .history-country-beginning{background:#324a37;color:#d9efda}.history-country-beginning+.history-type{margin-top:12px}
+.history-cast{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--border);font-size:13px;line-height:1.9}.history-cast strong{color:var(--text);font-weight:700}.history-cast span{color:var(--muted)}
+.history-year{display:grid;grid-template-columns:48px minmax(0,1fr);gap:22px;position:relative;margin:0 0 30px}.history-year-marker{display:flex;justify-content:center;padding-top:24px}.history-year-marker span{position:relative;z-index:1;width:13px;height:13px;border-radius:50%;background:var(--page);border:2px solid #879f8c}.history-year-details{min-width:0}.history-year-details summary{display:flex;align-items:center;gap:14px;width:max-content;max-width:100%;min-height:58px;padding:8px 18px;border:1px dashed #a3b4a7;border-radius:14px;background:var(--surface);cursor:pointer;list-style:none;color:var(--muted);font-size:13px}.history-year-details summary::-webkit-details-marker{display:none}.history-year-details summary:focus-visible{outline:3px solid #188a70;outline-offset:3px}.history-year-details summary time{font-size:21px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums}.history-year-details summary:after{content:'+';font-size:21px;color:var(--accent);line-height:1}.history-year-details[open] summary:after{content:'−'}.history-year-works{max-width:660px;margin-top:12px;padding:18px 22px;background:var(--raised);border:1px solid var(--border);border-radius:16px}.history-year-works article+article{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}.history-year-works article>span{font-size:12px;color:var(--muted)}.history-year-works h3{margin:2px 0 5px;font-size:18px}.history-year-works p{font-size:13px;color:var(--muted);line-height:1.9}.history-year-works p strong{color:var(--text)}@media(max-width:600px){.history-year{grid-template-columns:30px minmax(0,1fr);gap:10px}.history-year-marker{padding-top:23px}.history-year-details summary{gap:9px;padding-inline:12px;font-size:12px}.history-year-details summary time{font-size:18px}}
+
+/* Keep the country choice close to the timeline. */
+.history-hero{min-height:0;padding:clamp(22px,3.5vw,36px);border-radius:20px}
+.history-hero:after{width:260px;height:260px;left:-80px;bottom:-170px}
+.history-hero h1{font-size:clamp(27px,3.5vw,40px);line-height:1.35;margin:0}
+.history-country-picker{margin-top:18px;gap:8px}
+.history-country-picker>span{font-size:13px;margin-inline-end:6px;color:#d7e5d9}
+.history-country-picker button{min-height:42px;padding:7px 20px;font-size:14px}
+.history-country-picker button:focus-visible{outline:3px solid #d6eacb;outline-offset:3px}
+@media(max-width:600px){.history-hero{padding:22px;border-radius:16px}.history-hero h1{font-size:29px}.history-country-picker{margin-top:16px}.history-country-picker>span{width:100%}}
+
+/* Timeline cards: lead with the date, then the work and its context. */
+.history-event{margin-bottom:24px}
+.history-marker{padding-top:27px}
+.history-card{min-width:0;padding:22px 26px 24px;border-radius:16px;box-shadow:0 3px 14px #152c1c08}
+.history-event[data-era='silent'] .history-card,.history-event[data-era='blackWhite'] .history-card{filter:none}
+.history-card-top{align-items:flex-start}
+.history-card-top time{font-size:29px;line-height:1.35;letter-spacing:-.04em}
+.history-card-tags{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px;padding-top:3px}
+.history-card-tags .history-type,.history-card-tags .history-era{display:inline-flex;align-items:center;min-height:27px;margin:0;padding:2px 10px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--muted);font-size:11px;line-height:1.5;white-space:nowrap}
+.history-card-tags .history-type{background:#e5f0e7;border-color:#d5e5d7;color:#315b3c}
+[data-theme='dark'] .history-card-tags .history-type{background:#314437;border-color:#45614b;color:#d9efda}
+.history-card h2{margin:12px 0 6px;font-size:clamp(19px,2.4vw,24px);line-height:1.55}
+.history-card p{font-size:14px;line-height:1.9}
+.history-country-beginning{margin-top:12px}
+.history-cast{margin-top:14px;padding-top:12px;font-size:12px;line-height:1.8}
+.history-world-origin{margin-bottom:46px}
+.history-world-origin .history-card{padding:19px 24px;border-radius:16px}
+.history-world-origin .history-card-top time{font-size:27px}
+.history-world-origin .history-card h2{margin:10px 0 5px;font-size:20px}
+.history-world-origin .history-card p{font-size:13px;line-height:1.85}
+.history-year{margin-bottom:22px}
+.history-year-details summary{width:100%;min-height:62px;gap:12px;border-style:solid;border-radius:15px;background:var(--raised);font-size:12px}
+.history-year-details summary time{font-size:22px}
+.history-year-details summary:after{margin-inline-start:auto}
+.history-year-works{max-width:none;padding:18px 22px}
+.history-year-works h3{line-height:1.6}
+@media(max-width:600px){.history-event{margin-bottom:18px}.history-marker{padding-top:27px}.history-card{padding:18px;border-radius:14px}.history-card-top{gap:8px}.history-card-top time{font-size:25px}.history-card-tags{gap:4px}.history-card-tags .history-type,.history-card-tags .history-era{font-size:10px;padding-inline:7px}.history-card h2{font-size:19px}.history-card p{font-size:13px}.history-world-origin{margin-bottom:40px}.history-world-origin .history-card{padding:17px}.history-year-details summary{min-height:58px}.history-year-works{padding:16px}}

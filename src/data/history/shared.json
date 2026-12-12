@@ -1,8 +1,11 @@
 {
-  "title": "من الشاشة الأولى إلى اليوم",
+  "title": "تاريخ الشاشة",
   "description": "رحلة في محطات السينما والتلفزيون والدراما، بلدًا بعد بلد.",
   "chooseCountry": "اختر البلد",
   "countryBeginning": "البداية في",
+  "castLabel": "من أبطال العمل",
+  "castUnavailable": "لم أجد أسماء ممثلين موثقة لهذا الفيلم",
+  "yearWorks": "أعمال مختارة من هذا العام",
   "scrollHint": "مرّر للأسفل لتتبع الحكاية",
   "openingEvent": { "year": 1926, "era": "blackWhite", "type": "television", "title": "بداية التلفزيون في العالم", "description": "قدّم جون لوجي بيرد أول عرض علني للتلفزيون في لندن، ونقل صورًا متحركة عبر جهازه المبكر.", "source": "https://blog.scienceandmediamuseum.org.uk/history-of-british-television-timeline/" },
   "eraLabels": { "silent": "السينما الصامتة", "blackWhite": "أبيض و أسود", "color": "عصر الألوان", "modern": "المرحلة الحديثة" },

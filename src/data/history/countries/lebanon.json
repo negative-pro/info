@@ -3,11 +3,21 @@
   "name": "لبنان",
   "intro": "من مغامرة سينمائية صامتة إلى حضور عالمي على الشاشة.",
   "events": [
-    { "year": 1929, "era": "silent", "type": "cinema", "title": "مغامرات إلياس مبروك", "description": "يُعد أول فيلم محلي لبناني؛ كوميديا صامتة صُوّرت بالأبيض والأسود.", "source": "https://www.institutdesfinances.gov.lb/sites/default/files/2024-06/2019DW-Proposal.pdf" },
-    { "year": 1957, "era": "blackWhite", "type": "cinema", "title": "إلى أين؟ في مهرجان كان", "description": "وصل فيلم جورج نصر إلى مهرجان كان، في محطة بارزة للسينما اللبنانية خارج البلاد.", "source": "https://cdn-media.festival-cannes.com/pdf/0001/53/4b0efc11bff5ed3f4e6b9b889ea8cecda9f7c049.pdf" },
+    { "year": 1929, "era": "silent", "type": "cinema", "title": "مغامرات إلياس مبروك", "description": "يُعد أول فيلم محلي لبناني؛ كوميديا صامتة صُوّرت بالأبيض والأسود.", "cast": [], "source": "https://www.institutdesfinances.gov.lb/sites/default/files/2024-06/2019DW-Proposal.pdf" },
+    { "year": 1957, "era": "blackWhite", "type": "cinema", "title": "إلى أين؟ في مهرجان كان", "description": "وصل فيلم جورج نصر إلى مهرجان كان، في محطة بارزة للسينما اللبنانية خارج البلاد.", "cast": ["نزهة يونس", "شكيب خوري", "هيام يونس"], "castSource": "https://elcinema.com/work/1951857/cast", "source": "https://cdn-media.festival-cannes.com/pdf/0001/53/4b0efc11bff5ed3f4e6b9b889ea8cecda9f7c049.pdf" },
     { "year": 1959, "era": "blackWhite", "type": "television", "title": "انطلاق البث التلفزيوني", "description": "بدأت الشركة اللبنانية للتلفزيون البث، وفتحت الشاشة المنزلية مجالًا جديدًا للبرامج والدراما.", "source": "https://academic.oup.com/cairo-scholarship-online/book/15451/chapter-abstract/170061399" },
     { "year": 1967, "era": "color", "type": "television", "title": "بداية البث الملوّن", "description": "بدأت تجربة البث بالألوان في التلفزيون اللبناني، لتتغير لغة الصورة تدريجيًا.", "source": "https://en.wikipedia.org/wiki/Timeline_of_the_introduction_of_color_television_in_countries_and_territories" },
-    { "year": 2007, "era": "modern", "type": "cinema", "title": "سكر بنات", "description": "أعاد فيلم نادين لبكي لفت الأنظار عالميًا إلى الحكايات اللبنانية المعاصرة.", "source": "https://www.festival-cannes.com/en/f/caramel/" },
-    { "year": 2018, "era": "modern", "type": "cinema", "title": "كفرناحوم", "description": "فاز الفيلم بجائزة لجنة التحكيم في مهرجان كان، وواصل حضور السينما اللبنانية عالميًا.", "source": "https://www.festival-cannes.com/en/f/capharnaum/" }
+    { "year": 2007, "era": "modern", "type": "cinema", "title": "سكر بنات", "description": "أعاد فيلم نادين لبكي لفت الأنظار عالميًا إلى الحكايات اللبنانية المعاصرة.", "cast": ["نادين لبكي", "ياسمين المصري", "جوانا مكرزل"], "castSource": "https://www.asiapacificscreenawards.com/apsa-nominees-winners/2007/best-actress/nadine-labaki-yasmine-al-massri-joanna-moukarzel-gisele-aouad-aziza-semaan-siham-haddad-caramel", "source": "https://www.festival-cannes.com/en/f/caramel/" },
+    { "year": 2018, "era": "modern", "type": "cinema", "title": "كفرناحوم", "description": "فاز الفيلم بجائزة لجنة التحكيم في مهرجان كان، وواصل حضور السينما اللبنانية عالميًا.", "cast": ["زين الرفاعي", "يوردانوس شيفراو", "بولواتيفيه تريجر بانكول"], "castSource": "https://www.sonyclassics.com/capernaum/", "source": "https://www.festival-cannes.com/en/f/capharnaum/" }
+  ],
+  "yearHighlights": [
+    { "year": 1998, "works": [
+      { "title": "بيروت الغربية", "type": "cinema", "cast": ["رامي دويري", "محمد شماس", "رولا الأمين"], "source": "https://www.beirutfilmfestival.org/films/west-beirut/" },
+      { "title": "أشباح بيروت", "type": "cinema", "cast": ["عوني قواس", "دارينا الجندي", "ربيع مروة"], "source": "https://www.beirutfilmfestival.org/films/beyrouth-fantome/" }
+    ] },
+    { "year": 1999, "works": [
+      { "title": "البيت الزهر", "type": "cinema", "cast": ["حنان عبود", "فادي أبي سمرا", "آن ماري عفيف"], "source": "https://ui.eidr.org/content/10.5240/A322-01E9-96EA-622C-0F44-H" },
+      { "title": "المتحضرات", "type": "cinema", "cast": ["جليلة بكار", "تميم شحل", "كارمن لبس"], "source": "https://www.beirutfilmfestival.org/films/civilisees/" }
+    ] }
   ]
 }

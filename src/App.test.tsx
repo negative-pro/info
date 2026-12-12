@@ -106,8 +106,11 @@ describe('Arabic website catalog', () => {
     expect(document.querySelectorAll('.catalog-card')).toHaveLength(20)
     expect(screen.getByRole('button', { name: `${text.discover.page} 1` })).toHaveAttribute('aria-current', 'page')
     await userEvent.click(screen.getByRole('button', { name: text.discover.next }))
-    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length - 20)
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.slice(20, 40).length)
     expect(screen.getByRole('button', { name: `${text.discover.page} 2` })).toHaveAttribute('aria-current', 'page')
+    const lastPage = Math.ceil(items.length / 20)
+    await userEvent.click(screen.getByRole('button', { name: `${text.discover.page} ${lastPage}` }))
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length % 20 || 20)
     expect(pagination.querySelector('button:disabled')).toHaveTextContent(text.discover.next)
     await userEvent.type(screen.getByRole('textbox'), 'netflix')
     expect(screen.queryByRole('navigation', { name: text.discover.pagination })).not.toBeInTheDocument()
@@ -115,7 +118,7 @@ describe('Arabic website catalog', () => {
   })
   it('opens a requested Discover page directly', () => {
     page('/discover?page=2')
-    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.length - 20)
+    expect(document.querySelectorAll('.catalog-card')).toHaveLength(items.slice(20, 40).length)
     expect(screen.getByRole('button', { name: `${text.discover.page} 2` })).toHaveAttribute('aria-current', 'page')
   })
   it('filters movies and series and retains search across categories', async () => {
